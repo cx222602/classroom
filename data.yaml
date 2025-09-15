@@ -1,0 +1,13 @@
+train: E:\yolo\all_part\train\images
+val: E:\yolo\all_part\valid\images
+test: E:\yolo\all_part\test\images
+
+nc: 8
+names: ['On the seat', 'On-stage interaction', 'answer', 'discuss', 'stand', 'talk', 'teach', 'teacher']
+
+roboflow:
+  workspace: cx222
+  project: all_part
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/cx222/all_part/dataset/2
